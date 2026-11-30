@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-30 02:27",
+  "date": "2026-11-30 12:11",
   "all_games_today": [
     {
       "away_team": "Heat",
@@ -100,24 +100,24 @@
     {
       "away_team": "Clippers",
       "home_team": "Warriors",
-      "away_score": 52,
-      "home_score": 44,
-      "score": "52 - 44",
-      "status": "2nd Qtr             ",
-      "quarter": 2,
-      "time_remaining": "PT04M11.00S",
+      "away_score": 103,
+      "home_score": 105,
+      "score": "103 - 105",
+      "status": "Final",
+      "quarter": 4,
+      "time_remaining": "",
       "is_live": true,
       "is_completed": false
     },
     {
       "away_team": "Timberwolves",
       "home_team": "Kings",
-      "away_score": 12,
-      "home_score": 13,
-      "score": "12 - 13",
-      "status": "1st Qtr             ",
-      "quarter": 1,
-      "time_remaining": "PT06M28.00S",
+      "away_score": 116,
+      "home_score": 98,
+      "score": "116 - 98",
+      "status": "Final",
+      "quarter": 4,
+      "time_remaining": "",
       "is_live": true,
       "is_completed": false
     }
