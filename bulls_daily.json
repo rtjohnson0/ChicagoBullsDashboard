@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "bulls_season_stats": {},
   "next_game": {
     "date": null,
@@ -11,15 +11,9 @@
   "win_explanation": "",
   "injuries": [
     {
-      "player": "Powell",
-      "position": "SG",
-      "injury": "Mon, Nov 30",
-      "status": "Hamstring"
-    },
-    {
       "player": "Miller",
       "position": "SF",
-      "injury": "Mon, Nov 30",
+      "injury": "Tue, Dec 1",
       "status": "Hamstring"
     }
   ],
