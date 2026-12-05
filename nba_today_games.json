@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-04 17:58",
+  "date": "2026-12-05 00:36",
   "all_games_today": [
     {
       "away_team": "76ers",
       "home_team": "Hawks",
-      "away_score": 0,
-      "home_score": 0,
-      "score": "N/A",
-      "status": "7:00 pm ET",
-      "quarter": 0,
-      "time_remaining": "",
-      "is_live": false,
+      "away_score": 24,
+      "home_score": 20,
+      "score": "24 - 20",
+      "status": "1st Qtr             ",
+      "quarter": 1,
+      "time_remaining": "PT03M40.00S",
+      "is_live": true,
       "is_completed": false
     },
     {
