@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-07 02:50",
+  "date": "2026-12-07 12:14",
   "all_games_today": [
     {
       "away_team": "Suns",
@@ -76,12 +76,12 @@
     {
       "away_team": "Kings",
       "home_team": "Nuggets",
-      "away_score": 24,
-      "home_score": 39,
-      "score": "24 - 39",
-      "status": "2nd Qtr             ",
-      "quarter": 2,
-      "time_remaining": "PT10M003.00S",
+      "away_score": 102,
+      "home_score": 115,
+      "score": "102 - 115",
+      "status": "Final",
+      "quarter": 4,
+      "time_remaining": "",
       "is_live": true,
       "is_completed": false
     }
