@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-08",
   "bulls_season_stats": {},
   "next_game": {
     "date": null,
@@ -13,7 +13,13 @@
     {
       "player": "Powell",
       "position": "SG",
-      "injury": "Sun, Dec 6",
+      "injury": "Mon, Dec 7",
+      "status": "Hamstring"
+    },
+    {
+      "player": "Giddey",
+      "position": "PG",
+      "injury": "Mon, Dec 7",
       "status": "Hamstring"
     }
   ],
