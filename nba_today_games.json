@@ -1,29 +1,4 @@
 {
-  "date": "2026-12-09 08:08",
-  "all_games_today": [
-    {
-      "away_team": "Celtics",
-      "home_team": "Hawks",
-      "away_score": 111,
-      "home_score": 97,
-      "score": "111 - 97",
-      "status": "Final",
-      "quarter": 4,
-      "time_remaining": "",
-      "is_live": true,
-      "is_completed": false
-    },
-    {
-      "away_team": "Spurs",
-      "home_team": "Grizzlies",
-      "away_score": 109,
-      "home_score": 91,
-      "score": "109 - 91",
-      "status": "Final",
-      "quarter": 4,
-      "time_remaining": "",
-      "is_live": true,
-      "is_completed": false
-    }
-  ]
+  "date": "2026-12-09 23:27",
+  "all_games_today": []
 }
