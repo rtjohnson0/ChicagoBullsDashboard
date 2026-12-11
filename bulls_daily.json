@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "bulls_season_stats": {},
   "next_game": {
     "date": null,
@@ -11,10 +11,10 @@
   "win_explanation": "",
   "injuries": [
     {
-      "player": "Giddey",
-      "position": "PG",
-      "injury": "Tue, Dec 8",
-      "status": "Hamstring"
+      "player": "Wilson",
+      "position": "PF",
+      "injury": "Thu, Dec 10",
+      "status": "Hand"
     }
   ],
   "league_ranks": {},
