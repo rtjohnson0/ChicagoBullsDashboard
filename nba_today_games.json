@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-11 21:22",
+  "date": "2026-12-12 11:26",
   "all_games_today": [
     {
       "away_team": "Spurs",
       "home_team": "Celtics",
-      "away_score": 0,
-      "home_score": 0,
-      "score": "N/A",
-      "status": "8:00 pm ET",
-      "quarter": 0,
+      "away_score": 84,
+      "home_score": 94,
+      "score": "84 - 94",
+      "status": "Final",
+      "quarter": 4,
       "time_remaining": "",
-      "is_live": false,
+      "is_live": true,
       "is_completed": false
     }
   ]
