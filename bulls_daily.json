@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "bulls_season_stats": {},
   "next_game": {
     "date": null,
@@ -13,7 +13,7 @@
     {
       "player": "Miller",
       "position": "SF",
-      "injury": "Sun, Dec 13",
+      "injury": "Mon, Dec 14",
       "status": "Illness"
     }
   ],
