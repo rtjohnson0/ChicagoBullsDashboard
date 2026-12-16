@@ -1,28 +1,28 @@
 {
-  "date": "2026-12-15 23:44",
+  "date": "2026-12-16 10:24",
   "all_games_today": [
     {
       "away_team": "Spurs",
       "home_team": "Cavaliers",
-      "away_score": 0,
-      "home_score": 0,
-      "score": "N/A",
-      "status": "8:00 pm ET",
-      "quarter": 0,
+      "away_score": 117,
+      "home_score": 113,
+      "score": "117 - 113",
+      "status": "Final",
+      "quarter": 4,
       "time_remaining": "",
-      "is_live": false,
+      "is_live": true,
       "is_completed": false
     },
     {
       "away_team": "Nuggets",
       "home_team": "Trail Blazers",
-      "away_score": 0,
-      "home_score": 0,
-      "score": "N/A",
-      "status": "11:00 pm ET",
-      "quarter": 0,
+      "away_score": 120,
+      "home_score": 111,
+      "score": "120 - 111",
+      "status": "Final",
+      "quarter": 4,
       "time_remaining": "",
-      "is_live": false,
+      "is_live": true,
       "is_completed": false
     }
   ]
