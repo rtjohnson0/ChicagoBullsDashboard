@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "bulls_season_stats": {},
   "next_game": {
     "date": null,
@@ -11,10 +11,10 @@
   "win_explanation": "",
   "injuries": [
     {
-      "player": "Wilson",
+      "player": "Essengue",
       "position": "PF",
-      "injury": "Thu, Dec 10",
-      "status": "Hand"
+      "injury": "Thu, Dec 17",
+      "status": "Back"
     }
   ],
   "league_ranks": {},
