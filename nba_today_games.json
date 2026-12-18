@@ -1,40 +1,40 @@
 {
-  "date": "2026-12-17 23:00",
+  "date": "2026-12-18 02:20",
   "all_games_today": [
-    {
-      "away_team": "Trail Blazers",
-      "home_team": "Pacers",
-      "away_score": 0,
-      "home_score": 0,
-      "score": "N/A",
-      "status": "7:00 pm ET",
-      "quarter": 0,
-      "time_remaining": "",
-      "is_live": false,
-      "is_completed": false
-    },
     {
       "away_team": "Mavericks",
       "home_team": "76ers",
-      "away_score": 0,
-      "home_score": 0,
-      "score": "N/A",
-      "status": "7:00 pm ET",
-      "quarter": 0,
-      "time_remaining": "",
-      "is_live": false,
+      "away_score": 104,
+      "home_score": 108,
+      "score": "104 - 108",
+      "status": "Q4 :49.0",
+      "quarter": 4,
+      "time_remaining": "PT00M49.00S",
+      "is_live": true,
+      "is_completed": false
+    },
+    {
+      "away_team": "Trail Blazers",
+      "home_team": "Pacers",
+      "away_score": 98,
+      "home_score": 90,
+      "score": "98 - 90",
+      "status": "Q4 5:16",
+      "quarter": 4,
+      "time_remaining": "PT05M16.00S",
+      "is_live": true,
       "is_completed": false
     },
     {
       "away_team": "Hawks",
       "home_team": "Nuggets",
-      "away_score": 0,
-      "home_score": 0,
-      "score": "N/A",
-      "status": "9:00 pm ET",
-      "quarter": 0,
-      "time_remaining": "",
-      "is_live": false,
+      "away_score": 11,
+      "home_score": 14,
+      "score": "11 - 14",
+      "status": "Q1 7:22",
+      "quarter": 1,
+      "time_remaining": "PT07M22.00S",
+      "is_live": true,
       "is_completed": false
     }
   ]
