@@ -1,42 +1,6 @@
 {
-  "date": "2026-12-20 02:17",
+  "date": "2026-12-20 08:14",
   "all_games_today": [
-    {
-      "away_team": "Bulls",
-      "home_team": "Mavericks",
-      "away_score": 45,
-      "home_score": 60,
-      "score": "45 - 60",
-      "status": "Half",
-      "quarter": 2,
-      "time_remaining": "PT00M00.00S",
-      "is_live": true,
-      "is_completed": false
-    },
-    {
-      "away_team": "Magic",
-      "home_team": "Hawks",
-      "away_score": 87,
-      "home_score": 92,
-      "score": "87 - 92",
-      "status": "Q4 4:54",
-      "quarter": 4,
-      "time_remaining": "PT04M54.00S",
-      "is_live": true,
-      "is_completed": false
-    },
-    {
-      "away_team": "Lakers",
-      "home_team": "Nuggets",
-      "away_score": 10,
-      "home_score": 12,
-      "score": "10 - 12",
-      "status": "Q1 6:44",
-      "quarter": 1,
-      "time_remaining": "PT06M44.00S",
-      "is_live": true,
-      "is_completed": false
-    },
     {
       "away_team": "Trail Blazers",
       "home_team": "Hornets",
@@ -45,6 +9,42 @@
       "score": "119 - 108",
       "status": "Final/OT",
       "quarter": 5,
+      "time_remaining": "",
+      "is_live": true,
+      "is_completed": false
+    },
+    {
+      "away_team": "Magic",
+      "home_team": "Hawks",
+      "away_score": 91,
+      "home_score": 99,
+      "score": "91 - 99",
+      "status": "Final",
+      "quarter": 4,
+      "time_remaining": "",
+      "is_live": true,
+      "is_completed": false
+    },
+    {
+      "away_team": "Bulls",
+      "home_team": "Mavericks",
+      "away_score": 107,
+      "home_score": 128,
+      "score": "107 - 128",
+      "status": "Final",
+      "quarter": 4,
+      "time_remaining": "",
+      "is_live": true,
+      "is_completed": false
+    },
+    {
+      "away_team": "Lakers",
+      "home_team": "Nuggets",
+      "away_score": 114,
+      "home_score": 106,
+      "score": "114 - 106",
+      "status": "Final",
+      "quarter": 4,
       "time_remaining": "",
       "is_live": true,
       "is_completed": false
