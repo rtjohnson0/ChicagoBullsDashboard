@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "bulls_season_stats": {},
   "next_game": {
     "date": null,
@@ -10,6 +10,12 @@
   "win_probability": null,
   "win_explanation": "",
   "injuries": [
+    {
+      "player": "Claxton",
+      "position": "C",
+      "injury": "Sun, Dec 20",
+      "status": "Groin"
+    },
     {
       "player": "Smith",
       "position": "C",
