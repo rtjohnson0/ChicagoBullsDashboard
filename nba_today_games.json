@@ -1,30 +1,6 @@
 {
-  "date": "2026-12-22 03:56",
+  "date": "2026-12-22 10:53",
   "all_games_today": [
-    {
-      "away_team": "Nuggets",
-      "home_team": "Clippers",
-      "away_score": 24,
-      "home_score": 12,
-      "score": "24 - 12",
-      "status": "Q1 3:44",
-      "quarter": 1,
-      "time_remaining": "PT03M44.00S",
-      "is_live": true,
-      "is_completed": false
-    },
-    {
-      "away_team": "Pacers",
-      "home_team": "Lakers",
-      "away_score": 41,
-      "home_score": 43,
-      "score": "41 - 43",
-      "status": "Q2 5:00",
-      "quarter": 2,
-      "time_remaining": "PT05M00.00S",
-      "is_live": true,
-      "is_completed": false
-    },
     {
       "away_team": "76ers",
       "home_team": "Hornets",
@@ -115,6 +91,30 @@
       "away_score": 103,
       "home_score": 118,
       "score": "103 - 118",
+      "status": "Final",
+      "quarter": 4,
+      "time_remaining": "",
+      "is_live": true,
+      "is_completed": false
+    },
+    {
+      "away_team": "Pacers",
+      "home_team": "Lakers",
+      "away_score": 108,
+      "home_score": 109,
+      "score": "108 - 109",
+      "status": "Final",
+      "quarter": 4,
+      "time_remaining": "",
+      "is_live": true,
+      "is_completed": false
+    },
+    {
+      "away_team": "Nuggets",
+      "home_team": "Clippers",
+      "away_score": 126,
+      "home_score": 88,
+      "score": "126 - 88",
       "status": "Final",
       "quarter": 4,
       "time_remaining": "",
