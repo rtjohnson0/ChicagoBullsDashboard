@@ -1,18 +1,6 @@
 {
-  "date": "2026-12-23 02:51",
+  "date": "2026-12-23 09:15",
   "all_games_today": [
-    {
-      "away_team": "Pistons",
-      "home_team": "Thunder",
-      "away_score": 98,
-      "home_score": 82,
-      "score": "98 - 82",
-      "status": "Q3 3:44",
-      "quarter": 3,
-      "time_remaining": "PT03M44.00S",
-      "is_live": true,
-      "is_completed": false
-    },
     {
       "away_team": "Raptors",
       "home_team": "Wizards",
@@ -26,15 +14,27 @@
       "is_completed": false
     },
     {
+      "away_team": "Pistons",
+      "home_team": "Thunder",
+      "away_score": 127,
+      "home_score": 117,
+      "score": "127 - 117",
+      "status": "Final",
+      "quarter": 4,
+      "time_remaining": "",
+      "is_live": true,
+      "is_completed": false
+    },
+    {
       "away_team": "Mavericks",
       "home_team": "Warriors",
-      "away_score": 0,
-      "home_score": 0,
-      "score": "N/A",
-      "status": "10:30 pm ET",
-      "quarter": 0,
+      "away_score": 128,
+      "home_score": 118,
+      "score": "128 - 118",
+      "status": "Final",
+      "quarter": 4,
       "time_remaining": "",
-      "is_live": false,
+      "is_live": true,
       "is_completed": false
     }
   ]
