@@ -1,28 +1,28 @@
 {
-  "date": "2026-12-26 17:21",
+  "date": "2026-12-26 21:02",
   "all_games_today": [
-    {
-      "away_team": "Trail Blazers",
-      "home_team": "Wizards",
-      "away_score": 0,
-      "home_score": 0,
-      "score": "N/A",
-      "status": "1:00 pm ET",
-      "quarter": 0,
-      "time_remaining": "",
-      "is_live": false,
-      "is_completed": false
-    },
     {
       "away_team": "Hornets",
       "home_team": "Hawks",
-      "away_score": 0,
-      "home_score": 0,
-      "score": "N/A",
-      "status": "3:30 pm ET",
-      "quarter": 0,
+      "away_score": 29,
+      "home_score": 37,
+      "score": "29 - 37",
+      "status": "Q1 1:42",
+      "quarter": 1,
+      "time_remaining": "PT01M42.00S",
+      "is_live": true,
+      "is_completed": false
+    },
+    {
+      "away_team": "Trail Blazers",
+      "home_team": "Wizards",
+      "away_score": 113,
+      "home_score": 123,
+      "score": "113 - 123",
+      "status": "Final",
+      "quarter": 4,
       "time_remaining": "",
-      "is_live": false,
+      "is_live": true,
       "is_completed": false
     },
     {
