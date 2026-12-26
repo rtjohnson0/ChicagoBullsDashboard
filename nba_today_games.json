@@ -1,18 +1,6 @@
 {
-  "date": "2026-12-26 05:53",
+  "date": "2026-12-26 11:59",
   "all_games_today": [
-    {
-      "away_team": "Nuggets",
-      "home_team": "Warriors",
-      "away_score": 108,
-      "home_score": 94,
-      "score": "108 - 94",
-      "status": "Q4 5:39",
-      "quarter": 4,
-      "time_remaining": "PT05M39.00S",
-      "is_live": true,
-      "is_completed": false
-    },
     {
       "away_team": "Spurs",
       "home_team": "Knicks",
@@ -55,6 +43,18 @@
       "away_score": 114,
       "home_score": 107,
       "score": "114 - 107",
+      "status": "Final",
+      "quarter": 4,
+      "time_remaining": "",
+      "is_live": true,
+      "is_completed": false
+    },
+    {
+      "away_team": "Nuggets",
+      "home_team": "Warriors",
+      "away_score": 116,
+      "home_score": 108,
+      "score": "116 - 108",
       "status": "Final",
       "quarter": 4,
       "time_remaining": "",
