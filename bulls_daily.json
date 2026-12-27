@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "bulls_season_stats": {},
   "next_game": {
     "date": null,
@@ -11,28 +11,10 @@
   "win_explanation": "",
   "injuries": [
     {
-      "player": "Smith",
-      "position": "C",
-      "injury": "Fri, Dec 25",
-      "status": "Calf"
-    },
-    {
       "player": "Williams",
       "position": "PF",
-      "injury": "Fri, Dec 25",
+      "injury": "Sun, Dec 27",
       "status": "Hamstring"
-    },
-    {
-      "player": "Wilson",
-      "position": "PF",
-      "injury": "Fri, Dec 25",
-      "status": "Hand"
-    },
-    {
-      "player": "Essengue",
-      "position": "PF",
-      "injury": "Fri, Dec 25",
-      "status": "Hip"
     }
   ],
   "league_ranks": {},
