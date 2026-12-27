@@ -1,30 +1,6 @@
 {
-  "date": "2026-12-27 00:49",
+  "date": "2026-12-27 06:41",
   "all_games_today": [
-    {
-      "away_team": "Raptors",
-      "home_team": "Magic",
-      "away_score": 27,
-      "home_score": 27,
-      "score": "27 - 27",
-      "status": "Q2 9:51",
-      "quarter": 2,
-      "time_remaining": "PT09M51.00S",
-      "is_live": true,
-      "is_completed": false
-    },
-    {
-      "away_team": "Pelicans",
-      "home_team": "Nets",
-      "away_score": 74,
-      "home_score": 78,
-      "score": "74 - 78",
-      "status": "Q3 1:31",
-      "quarter": 3,
-      "time_remaining": "PT01M31.00S",
-      "is_live": true,
-      "is_completed": false
-    },
     {
       "away_team": "Trail Blazers",
       "home_team": "Wizards",
@@ -62,39 +38,63 @@
       "is_completed": false
     },
     {
+      "away_team": "Pelicans",
+      "home_team": "Nets",
+      "away_score": 110,
+      "home_score": 113,
+      "score": "110 - 113",
+      "status": "Final",
+      "quarter": 4,
+      "time_remaining": "",
+      "is_live": true,
+      "is_completed": false
+    },
+    {
+      "away_team": "Raptors",
+      "home_team": "Magic",
+      "away_score": 84,
+      "home_score": 94,
+      "score": "84 - 94",
+      "status": "Final",
+      "quarter": 4,
+      "time_remaining": "",
+      "is_live": true,
+      "is_completed": false
+    },
+    {
       "away_team": "Pistons",
       "home_team": "Bulls",
-      "away_score": 0,
-      "home_score": 0,
-      "score": "N/A",
-      "status": "8:00 pm ET",
-      "quarter": 0,
+      "away_score": 115,
+      "home_score": 106,
+      "score": "115 - 106",
+      "status": "Final",
+      "quarter": 4,
       "time_remaining": "",
-      "is_live": false,
+      "is_live": true,
       "is_completed": false
     },
     {
       "away_team": "Suns",
       "home_team": "Mavericks",
-      "away_score": 0,
-      "home_score": 0,
-      "score": "N/A",
-      "status": "8:00 pm ET",
-      "quarter": 0,
+      "away_score": 109,
+      "home_score": 117,
+      "score": "109 - 117",
+      "status": "Final",
+      "quarter": 4,
       "time_remaining": "",
-      "is_live": false,
+      "is_live": true,
       "is_completed": false
     },
     {
       "away_team": "Grizzlies",
       "home_team": "Clippers",
-      "away_score": 0,
-      "home_score": 0,
-      "score": "N/A",
-      "status": "10:30 pm ET",
-      "quarter": 0,
+      "away_score": 122,
+      "home_score": 100,
+      "score": "122 - 100",
+      "status": "Final",
+      "quarter": 4,
       "time_remaining": "",
-      "is_live": false,
+      "is_live": true,
       "is_completed": false
     }
   ]
