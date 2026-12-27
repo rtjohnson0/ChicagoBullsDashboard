@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-27 18:52",
+  "date": "2026-12-27 22:41",
   "all_games_today": [
     {
       "away_team": "Thunder",
       "home_team": "Rockets",
-      "away_score": 0,
-      "home_score": 0,
-      "score": "N/A",
-      "status": "3:30 pm ET",
-      "quarter": 0,
-      "time_remaining": "",
-      "is_live": false,
+      "away_score": 100,
+      "home_score": 84,
+      "score": "100 - 84",
+      "status": "Q4 7:27",
+      "quarter": 4,
+      "time_remaining": "PT07M27.00S",
+      "is_live": true,
       "is_completed": false
     },
     {
