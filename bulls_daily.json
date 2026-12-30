@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "bulls_season_stats": {},
   "next_game": {
     "date": null,
@@ -13,8 +13,14 @@
     {
       "player": "Collins",
       "position": "C",
-      "injury": "Tue, Dec 29",
+      "injury": "Wed, Dec 30",
       "status": "Illness"
+    },
+    {
+      "player": "Claxton",
+      "position": "C",
+      "injury": "Wed, Dec 30",
+      "status": "Foot"
     }
   ],
   "league_ranks": {},
